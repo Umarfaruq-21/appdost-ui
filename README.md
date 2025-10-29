@@ -17,4 +17,4 @@ React.js, Tailwind CSS, Framer Motion
 [👉 View Deployed App](https://appdost-dm7nk2mt1-ayeshabegammnadaf-9842s-projects.vercel.app/)
 
 👩‍💻 Author
-Umar
+Developer: [Umarfaruq](https://github.com/umarfaruq-21)
