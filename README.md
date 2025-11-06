@@ -3,6 +3,9 @@ AppDost UI – Frontend Developer Assignment
 🚀 Overview
 A creative redesign of the AppDost interface using React.js and Tailwind CSS with smooth Framer Motion animations, dark mode, and responsive design.
 
+🌍 Live Demo
+[View Deployed App](https://appdost-j96xqrmml-umarfaruqvercel-projects.vercel.app/)
+
 ✨ Features
 - Modern responsive layout  
 - Framer Motion animations  
